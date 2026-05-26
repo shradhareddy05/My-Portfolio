@@ -1,0 +1,45 @@
+.bg-common
+{
+    background-color: #AB0C2F;
+}
+.navbar-nav li
+{
+    padding-left:30px;
+    padding-right:30px;
+}
+.gap
+{
+    padding-top:80px;
+    padding-bottom:80px ;
+}
+.text-justify{
+    text-align: justify;
+}
+.odd
+{
+    background-color: #ca6262;
+}
+.border-white
+{
+    border:1px solid white;
+}
+.icon-box{
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    margin: auto;
+    border-radius: 50%;
+    background-color: #AB0C2F;
+    color: white;
+    font-size: 35px;
+}
+
+.card h3{
+    color: #AB0C2F;
+}
+
+.card p{
+    color: #555;
+    font-size: 16px;
+    line-height: 1.7;
+}
